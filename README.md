@@ -1,3 +1,5 @@
+
+
 # Model-aided FedQMIX
 ## Introduction
 This repository contains the implementation of the paper [Model-aided Federated Reinforcement Learning for Multi-UAV Trajectory Planning in IoT Networks](https://arxiv.org/abs/2306.02029).
@@ -37,7 +39,7 @@ If you want to evaluate the above trained model, you can run the following comma
 $ python evaluate.py --map=RDM --model=True --alg=qmix --tag=model_aided_fedqmix --n_agents=3 
 ```
 ### Plot
-Once the model training is complete, you can visualize the results using the `Plot.py` script.
+Once the model training is complete, you can visualize the results using the `Plot.py` script. The `evaluate.py` script also saves trajectory figures (`trj.pdf` and `trj.png`) to the experiment result directory.
 
 ### Hints
 We also provide an algorithm to improve the model learning performance by using k-means algorithm, you can try it by setting `--model=True --sample_method=kmeans`.
